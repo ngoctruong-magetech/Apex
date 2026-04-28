@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bfy0m0xcq4yo7"
+
+[deps]
+
+files=["res://Map/Circuit Le Mans Bugatti v1.0 update 2019/Circuit Le Mans Bugatti/content/tracks/bugatti/data/oldside_r.0.000110.translation"]
+
+source_file="res://Map/Circuit Le Mans Bugatti v1.0 update 2019/Circuit Le Mans Bugatti/content/tracks/bugatti/data/oldside_r.csv"
+dest_files=["res://Map/Circuit Le Mans Bugatti v1.0 update 2019/Circuit Le Mans Bugatti/content/tracks/bugatti/data/oldside_r.0.000110.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
